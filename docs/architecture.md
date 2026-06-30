@@ -1,0 +1,1 @@
+Policy -> AI adjudication -> validator consensus -> state.

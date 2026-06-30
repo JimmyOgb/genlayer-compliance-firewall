@@ -1,0 +1,1 @@
+Uses gl.eq_principle.strict_eq() for validator agreement.
